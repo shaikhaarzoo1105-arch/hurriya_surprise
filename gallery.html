@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoor's Little World 🌹</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 25px 15px;
+            text-align: center;
+            font-family: Georgia, serif;
+            color: #5a2638;
+background: linear-gradient(135deg, #ffe4ec, #f8b6c8);
+        }
+
+        h1 {
+            color: #8a3655;
+        }
+
+        .intro {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 850px;
+            margin: 30px auto;
+        }
+
+        .photo {
+            background: #fff0f3;
+            color: #5b1830;
+            padding: 12px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(190, 80, 120, 0.25);
+        }
+
+        .photo img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .photo p {
+            font-size: 17px;
+        }
+
+        .message {
+            max-width: 600px;
+            margin: 35px auto;
+            padding: 25px;
+            border: 1px solid #f3b6c6;
+            border-radius: 20px;
+            line-height: 1.8;
+            background: rgba(255,255,255,0.08);
+        }
+        .special {
+    background: linear-gradient(135deg, #ffe0ec, #fff0f5);
+    color: #800020;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(128, 0, 32, 0.2);
+}
+
+.special h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.special p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+.special {
+    background: linear-gradient(135deg, #ffe0ec, #fff0f5);
+    color: #800020;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(128, 0, 32, 0.2);
+}
+
+.special h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.special p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+}
+
+.heart {
+    display: inline-block;
+    animation: floatHeart 3s ease-in-out infinite;
+    font-size: 25px;
+    margin: 10px;
+}
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Your Little World, Hoor 🌹</h1>
+
+    <p class="intro">
+        A little collection of beautiful moments<br>
+        and a whole lot of love for you. ❤️
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="photos/hoor1.jpg.jpeg" alt="Hoor's photo 1">
+            <p>Beautiful inside and out 💗</p>
+        </div>
+
+        <div class="photo">
+            <img src="photos/hoor2.jpg.jpeg" alt="Hoor's photo 2">
+            <p>A little sunshine 🌸</p>
+        </div>
+
+        <div class="photo">
+            <img src="photos/hoor3.jpg.jpeg" alt="Hoor's photo 3">
+            <p>Forever lovely 🌹</p>
+        </div>
+
+        <div class="photo">
+            <img src="photos/hoor4.jpg.jpeg" alt="Hoor's photo 4">
+            <p>Simply special ✨</p>
+        </div>
+
+        <div class="photo">
+            <img src="photos/hoor5.jpg.jpeg" alt="Hoor's photo 5">
+            <p>Our precious Hoor ❤️</p>
+        </div>
+
+    </div>
+
+    <div class="message">
+        <h2>A Little Message for You 💌</h2>
+
+        <p>
+            Dear Hoor,<br>
+            You deserve all the happiness in the world.
+            Never forget how special you are.
+            This little website is made just for you,
+            with lots of love. ❤️
+        </p>
+
+        <p>Always keep smiling! 🌷</p>
+    </div>
+
+    <p>
+    Hoor, you are more than just a friend to me.
+    You are someone whose presence makes my world brighter.
+    No matter how far life takes us, you'll always have
+    a special place in my heart. Thank you for being you.
+    I hope you never forget how precious you are to me. ❤️
+</p>
+<section class="special">
+    <h2>Why Hoor Is So Special ❤️</h2>
+    <p>You are one of the most beautiful parts of my life.</p>
+    <p>Your smile makes ordinary days special.</p>
+    <p>Thank you for being you, Hoor. 🌹</p>
+</section>
+<section class="special">
+    <h2>Reasons Why I Never Want to Lose You 💗</h2>
+    <p>❤️ Your beautiful smile makes my day brighter.</p>
+    <p>🌸 You understand me in ways others don't.</p>
+    <p>🥹 You make even ordinary moments special.</p>
+    <p>💕 I can be myself around you.</p>
+    <p>🌹 Our friendship means more to me than words can say.</p>
+</section>
+<div class="heart">❤️</div>
+<div class="heart">💕</div>
+<div class="heart">💗</div>
+<div class="heart">💖</div>
+<div class="heart">💞</div>
+<div class="special">
+    <button onclick="document.getElementById('secret').style.display='block'">
+        One Last Secret for You 💌
+    </button>
+
+    <p id="secret" style="display:none;">
+        Hoor, no matter what happens in life, you'll always be
+        someone special to me. I'm lucky to have you. ❤️🌹
+    </p>
+</div>
+<section class="special">
+    <h2>Thank You for Being in My Life, Hoor! 🌹</h2>
+    <p>Some people make life beautiful just by being in it.</p>
+    <p>You're one of those people, Hoor. ❤️</p>
+    <p>Our memories will always be precious to me. 💗</p>
+    <div style="font-size: 50px;">🌹</div>
+    <p>With lots of love, always. 💕</p>
+</section>
+</body>
+</html>

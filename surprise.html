@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Secret for Hoor ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-family: Georgia, serif;
+            background: linear-gradient(135deg, #3b071b, #781b3b);
+            color: #fff0f3;
+        }
+
+        .card {
+            width: 85%;
+            max-width: 400px;
+            padding: 35px 20px;
+            border: 1px solid #e9a9ba;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.08);
+            box-shadow: 0 10px 35px #25000f;
+        }
+
+        .rose {
+            font-size: 55px;
+        }
+
+        h1 {
+            color: #ffc5d5;
+        }
+
+        input {
+            width: 80%;
+            padding: 13px;
+            border: none;
+            border-radius: 20px;
+            text-align: center;
+            font-size: 17px;
+            margin: 15px 0;
+        }
+
+        button {
+            padding: 13px 28px;
+            border: none;
+            border-radius: 25px;
+            background: #f3b6c6;
+            color: #4b1025;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        #message {
+            color: #ffd0dc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="rose">🌹</div>
+
+        <h1>A Little Secret, Hoor</h1>
+
+        <p>A special little world is waiting for you.</p>
+
+        <p>Enter your birthday to unlock it ❤️</p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your secret password"
+        >
+
+        <br>
+
+        <button onclick="unlock()">Unlock My Surprise</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function unlock() {
+            let password = document.getElementById("password").value;
+
+            if (password === "03032006") {
+                window.location.href = "gallery.html";
+            } else {
+                document.getElementById("message").innerText =
+                    "Oops! Try again, Hoor 💗";
+            }
+        }
+    </script>
+
+</body>
+</html>
