@@ -1,103 +1,168 @@
+
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Secret for Hoor ❤️</title>
-
+<html>
     <style>
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            font-family: Georgia, serif;
-            background: linear-gradient(135deg, #3b071b, #781b3b);
-            color: #fff0f3;
-        }
+body {
+  background: linear-gradient(135deg, #ffc0cb, #ffe4e1, #ffb6c1);
+  font-family: Georgia, serif;
+  text-align: center;
+  color: #8b004f;
+}
 
-        .card {
-            width: 85%;
-            max-width: 400px;
-            padding: 35px 20px;
-            border: 1px solid #e9a9ba;
-            border-radius: 25px;
-            background: rgba(255,255,255,0.08);
-            box-shadow: 0 10px 35px #25000f;
-        }
+h1 {
+  color: #d63384;
+  font-size: 40px;
+}
 
-        .rose {
-            font-size: 55px;
-        }
+button {
+  background-color: #ff69b4;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+}
+</style>
+<head>
+<title>Happy Birthday Mummy ❤️</title>
 
-        h1 {
-            color: #ffc5d5;
-        }
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #ffe0e9, #fff1dc);
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #9b4560;
+}
 
-        input {
-            width: 80%;
-            padding: 13px;
-            border: none;
-            border-radius: 20px;
-            text-align: center;
-            font-size: 17px;
-            margin: 15px 0;
-        }
+.container {
+    padding: 40px 15px;
+}
 
-        button {
-            padding: 13px 28px;
-            border: none;
-            border-radius: 25px;
-            background: #f3b6c6;
-            color: #4b1025;
-            font-size: 17px;
-            cursor: pointer;
-        }
+h1 {
+    font-size: 38px;
+    color: #bd5273;
+}
 
-        #message {
-            color: #ffd0dc;
-        }
-    </style>
+.gift {
+    font-size: 110px;
+    cursor: pointer;
+    margin: 30px;
+    transition: transform 0.5s;
+}
+
+.gift:hover {
+    transform: scale(1.2);
+}
+
+#surprise {
+    display: none;
+    animation: fade 2s;
+}
+
+img {
+    width: 250px;
+    max-width: 85%;
+    border: 10px solid white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #d89aaa;
+}
+
+.message {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: 25px auto;
+    line-height: 1.8;
+}
+
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
 </head>
 
 <body>
 
-    <div class="card">
-        <div class="rose">🌹</div>
+<div class="container">
 
-        <h1>A Little Secret, Hoor</h1>
+<h1>Happy Birthday Mummy! ❤️</h1>
+<button onclick="showLetter()">💌 Open Your Letter</button>
 
-        <p>A special little world is waiting for you.</p>
+<div id="letter" style="display:none;">
+  <h2>Dear Mummy ❤️</h2>
+  <p>You are my biggest blessing. Thank you for your endless love, care and support. I love you so much! Happy Birthday, Mummy! 💖</p>
+</div>
 
-        <p>Enter your birthday to unlock it ❤️</p>
+<p>Something special is waiting for you...</p>
 
-        <input
-            type="password"
-            id="password"
-            placeholder="Enter your secret password"
-        >
+<div class="gift" onclick="openGift()">🎁</div>
 
-        <br>
+<p>Tap the gift to open your surprise!</p>
 
-        <button onclick="unlock()">Unlock My Surprise</button>
+<div id="surprise">
 
-        <p id="message"></p>
-    </div>
+<h2>A Beautiful Memory ❤️</h2>
 
-    <script>
-        function unlock() {
-            let password = document.getElementById("password").value;
+<img src="mummy.jpg" alt="Mummy's childhood photo">
 
-            if (password === "03032006") {
-                window.location.href = "gallery.html";
-            } else {
-                document.getElementById("message").innerText =
-                    "Oops! Try again, Hoor 💗";
-            }
-        }
-    </script>
+<div class="message">
+<h2>My Dearest Mummy 💗</h2>
 
+<p>
+You are my biggest blessing and my
+greatest happiness.
+
+I am so lucky to have you in my life.
+Your love means everything to me.
+
+I love you so much, Mummy!
+</p>
+
+<h2>Happy Birthday! 🌷</h2>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function openGift() {
+    document.getElementById("surprise").style.display = "block";
+}
+</script>
+<script>
+function showLetter() {
+  document.getElementById("letter").style.display = "block";
+}
+</script>
+<div class="hearts">❤️ 💕 💗 💖 💓 💞</div>
+
+<style>
+.hearts {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  font-size: 28px;
+  animation: float 4s infinite ease-in-out;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-35px); }
+  100% { transform: translateY(0); }
+}
+</style>
+<h2>🎵 A Special Song for Mummy Anees ❤️</h2>
+
+<audio controls>
+  <source src="Mummy, Make a Wish.mp3" type="audio/mpeg">
+  Your browser does not support audio.
+</audio>
 </body>
 </html>

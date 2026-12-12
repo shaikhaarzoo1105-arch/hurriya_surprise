@@ -1,68 +1,83 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little World of Hoor</title>
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Surprise for Mummy ❤️</title>
     <style>
         body {
             margin: 0;
             font-family: Georgia, serif;
-            background: #4b1025;
-            color: #fff0f3;
+            background: linear-gradient(135deg, #ffe1e8, #fff5e6);
             text-align: center;
+            color: #8b3a50;
         }
 
         .container {
-            padding: 80px 20px;
+            margin: 100px auto;
+            padding: 40px;
+            max-width: 400px;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 5px 25px #d9a0aa;
         }
 
         h1 {
-            font-size: 38px;
-            color: #ffd6df;
+            font-size: 32px;
         }
 
-        p {
-            font-size: 19px;
-            line-height: 1.8;
-        }
-
-        .rose {
-            font-size: 55px;
-            margin: 25px;
+        input {
+            padding: 12px;
+            border: 2px solid #e7a1b0;
+            border-radius: 10px;
+            font-size: 16px;
+            width: 80%;
         }
 
         button {
-            background: #f3b6c6;
-            color: #4b1025;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #d66b88;
+            color: white;
             border: none;
-            padding: 14px 28px;
-            border-radius: 25px;
+            border-radius: 20px;
             font-size: 17px;
             cursor: pointer;
+        }
+
+        button:hover {
+            background: #b94c6b;
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
-        <div class="rose">🌹</div>
 
-        <h1>A Little World Made Just for You</h1>
+<div class="container">
+    <h1>For My Dearest Mummy ❤️</h1>
+    <p>A little surprise is waiting for you...</p>
+    <p>Enter your secret password 🎀</p>
 
-        <p>Welcome, Hurriya Fatima ❤️</p>
+    <input type="password" id="password" placeholder="Enter password">
 
-        <p>
-            This little corner of the internet<br>
-            was created especially for you.
-        </p>
+    <br>
 
-        <p>With lots of love, for my Hoor 💗</p>
+    <button onclick="unlock()">Open My Surprise 🎁</button>
 
-        <button onclick="window.location.href='surprise.html'">
-            Open Your Surprise
-        </button>
-    </div>
+    <p id="message"></p>
+</div>
+
+<script>
+function unlock() {
+    let password = document.getElementById("password").value;
+
+    if (password === "1312") {
+        window.location.href = "surprise.html";
+    } else {
+        document.getElementById("message").innerText =
+        "Oops! Try again, Mummy ❤️";
+    }
+}
+</script>
+
 </body>
 </html>
